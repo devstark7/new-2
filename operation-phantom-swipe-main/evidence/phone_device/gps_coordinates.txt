@@ -1,0 +1,6 @@
+[SIMULATED GPS ARTEFACT LOG - extracted from fictional app cache]
+2026-05-30 13:55:02, 28.5708, 77.3260, ATM lobby - Sector 18 Noida (simulated)
+2026-05-31 09:10:44, 28.6139, 77.2090, ATM lobby - Connaught Place Delhi (simulated)
+2026-06-01 22:38:59, 28.4595, 77.0266, ATM lobby - Sector 29 Gurugram (simulated)
+2026-06-02 05:02:17, 29.9457, 76.8780, Border crossing checkpoint (simulated, fictional)
+2026-06-02 06:15:33, 30.7333, 76.7794, Suspect residence area, Chandigarh (simulated)

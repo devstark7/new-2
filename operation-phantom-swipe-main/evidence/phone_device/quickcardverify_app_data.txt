@@ -1,0 +1,9 @@
+[SIMULATED APP DATA - "QuickCardVerify" fraudulent card-testing app]
+Last sync: 2026-06-01 23:10:02
+Cards tested (session log, simulated/fabricated test PANs):
+  4111111111111111 - status: LIVE (simulated)
+  5500000000000004 - status: LIVE (simulated)
+  340000000000009  - status: DECLINED (simulated)
+  6011000000000004 - status: LIVE (simulated)
+  3530111333300000 - status: LIVE (simulated)
+Server endpoint contacted (simulated): api.fake-cardcheck-test.example

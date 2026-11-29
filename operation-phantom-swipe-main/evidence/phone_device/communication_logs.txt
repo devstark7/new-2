@@ -1,0 +1,15 @@
+[SIMULATED COMMUNICATION LOG EXTRACT - FICTIONAL PERSONS/CONTENT]
+
+--- Chat App: "SecureTalk" (simulated) ---
+[2026-05-29 21:03] Contact_A: "Batch 1 ready, drop point same as last time"
+[2026-05-29 21:05] Contact_B: "Confirmed. ATM lobby Sector 18 tonight"
+[2026-05-31 10:15] Contact_A: "5 dumps captured, encoding blanks tomorrow"
+[2026-06-01 23:02] Contact_B: "Move the reader before dawn, cameras rotate at 4am"
+[2026-06-02 01:47] Contact_A: "Cash out via 3 ATMs across border tomorrow, keep withdrawals under limit"
+
+--- SMS Log (simulated) ---
+[2026-05-30 08:12] From:+91-XXXXXXXXXX  "OTP 483920 for your transaction"
+[2026-05-30 08:12] From:+91-XXXXXXXXXX  "OTP 118273 for your transaction"
+
+NOTE: All names, numbers, and message content above are fictional and
+constructed for this simulation. No real individuals are referenced.

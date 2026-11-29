@@ -1,0 +1,7 @@
+[SIMULATED EXHIBIT - NOT REAL EVIDENCE]
+Device Type: ATM Card Skimmer (overlay type, magnetic stripe reader)
+Device ID (simulated serial): SKM-2026-0417
+Seizure Location: ATM lobby, City Bank Branch, Sector 18, Noida (simulated)
+Seizure Date/Time: 2026-06-02 03:14 IST (simulated)
+Storage Medium: Internal microSD (2GB) - simulated dump
+Condition: Powered off at seizure, battery present

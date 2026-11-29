@@ -1,0 +1,9 @@
+[SIMULATED EXHIBIT - NOT REAL EVIDENCE]
+Device Type: Android smartphone (suspect device)
+Model (simulated): Generic-Model X200
+IMEI (simulated): 000000-00-000000-0
+Seizure Location: Suspect residence, simulated address, Delhi NCR
+Seizure Date/Time: 2026-06-02 06:30 IST (simulated)
+Storage Medium: 64GB internal flash - simulated logical extraction
+Apps of Interest (simulated): "QuickCardVerify" (fraudulent card-testing app),
+  encrypted chat client, file manager with hidden vault folder

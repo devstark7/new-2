@@ -1,0 +1,32 @@
+[SIMULATED / SYNTHETIC DATA - FOR ACADEMIC USE ONLY]
+[Format mimics ISO/IEC 7813 Track 1 & 2 structure - all values are fabricated test data]
+
+Record 1:
+Track2: ;4111111111111111=29051010000000000?
+Cardholder(dummy): TEST/CARDHOLDER1
+Capture Timestamp: 2026-05-30 14:02:11
+
+Record 2:
+Track2: ;5500000000000004=27121010000000000?
+Cardholder(dummy): TEST/CARDHOLDER2
+Capture Timestamp: 2026-05-30 14:07:45
+
+Record 3:
+Track2: ;340000000000009=26081010000000000?
+Cardholder(dummy): TEST/CARDHOLDER3
+Capture Timestamp: 2026-05-31 09:12:33
+
+Record 4:
+Track2: ;6011000000000004=28031010000000000?
+Cardholder(dummy): TEST/CARDHOLDER4
+Capture Timestamp: 2026-05-31 09:20:02
+
+Record 5:
+Track2: ;3530111333300000=25101010000000000?
+Cardholder(dummy): TEST/CARDHOLDER5
+Capture Timestamp: 2026-06-01 22:41:18
+
+NOTE: All PANs above are publicly documented card-network TEST numbers
+(used for payment gateway sandbox testing) and are NOT linked to any
+real account. They are used here purely to give the simulated skimmer
+dump a realistic structural format for forensic string-search exercises.

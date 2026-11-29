@@ -1,0 +1,6 @@
+artefact_id,source_device,file_name,artefact_type,description,extraction_method,extracted_by,timestamp
+ART-001,SKM-2026-0417,skimmed_track_data.txt,Card Track Data,Simulated ISO7813 track2 dumps captured by skimmer,String search (regex for track pattern),Investigator A,2026-06-02 10:00
+ART-002,SKM-2026-0417,firmware_log.txt,Device Log,Firmware capture/power event log,Direct file extraction,Investigator A,2026-06-02 10:05
+ART-003,PHN-2026-0092,communication_logs.txt,Chat/SMS Log,Coordination messages between suspects,Logical extraction + keyword search,Investigator B,2026-06-02 11:15
+ART-004,PHN-2026-0092,gps_coordinates.txt,Location Data,GPS trail matching skimmer deployment sites,App cache parsing,Investigator B,2026-06-02 11:30
+ART-005,PHN-2026-0092,quickcardverify_app_data.txt,App Data,Card validation app session log,APK data directory extraction,Investigator B,2026-06-02 11:45
